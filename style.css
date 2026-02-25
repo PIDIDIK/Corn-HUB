@@ -1,0 +1,67 @@
+.bg{
+    background-color: black;
+}
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    background-color: rgb(46, 46, 46);
+    text-align: left;
+    color: orange;
+    
+}
+.main{
+    margin: 15px;
+    font-size: 50px;
+    background-color: #000000;
+    color: white;
+}
+.downMenu{
+    color: orange;
+    background-color: rgb(20, 20, 20);
+    margin: 25;
+    text-align: center;
+}
+.Fredy{
+    font-size: 67px ;
+    color: red;
+}   
+.img {
+    /*margin: 15px;*/
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 1rem;
+}
+.txt{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 1rem;   
+}
+
+.signin {
+  all: unset;                         /* сбрасывает все браузерные стили */
+  background-color: #1a73e8 !important;
+  color: white !important;
+  padding: 12px 28px !important;
+  font-size: 20px !important;
+  font-weight: bold !important;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.signin:hover {
+  background-color: #1557b0 !important;
+  transform: scale(1.45);
+}
+
+.SignIn{
+    display: block;
+    margin: 300px auto; /* auto по бокам = по центру */
+    width: 300px !important;
+    height: 40px !important;
+    font-size: 38px !important; /* размер текста */
+    padding: 10px;   /* внутренние отступы */
+}
